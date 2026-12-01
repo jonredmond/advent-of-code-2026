@@ -13,14 +13,6 @@ day02/ ...
 internal/aoc/    # shared helpers: ReadInput, Lines, Ints, Atoi
 ```
 
-## Daily workflow
-
-1. Open the puzzle at `https://adventofcode.com/2026/day/N`.
-2. Save your personal input (the "get your puzzle input" link) as `dayNN/input.txt`.
-3. Paste the puzzle's example into `const example` in `dayNN/main_test.go` and set `want`.
-4. Implement `part1` / `part2` in `dayNN/main.go` until the test passes.
-5. Run against your real input and submit.
-
 ## Running
 
 From the repo root:
