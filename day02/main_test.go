@@ -3,10 +3,10 @@ package main
 import "testing"
 
 // Paste the example from the puzzle description here.
-const example = ``
+const example = `rybryb`
 
 func TestPart1(t *testing.T) {
-	want := 0 // expected answer for the example
+	want := 16 // expected answer for the example
 	if example == "" {
 		t.Skip("example not filled in yet")
 	}
@@ -16,7 +16,7 @@ func TestPart1(t *testing.T) {
 }
 
 func TestPart2(t *testing.T) {
-	want := 0
+	want := 32
 	if example == "" {
 		t.Skip("example not filled in yet")
 	}
